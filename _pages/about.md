@@ -72,7 +72,7 @@ My primary research interest is in computer vision especially group activity und
 <!-- <a href="https://arxiv.org/abs/2511.03666" style="color: #7289da; text-decoration: none;">[Paper]</a> -->
 <!-- <a href="https://cvlab.postech.ac.kr/research/PABU/" style="color: #7289da; text-decoration: none;">[Project Page]</a> \\ -->
 Youngkil Song, Yoonjae Baek, Dongwon Kim, Inho Kim, <u>Dongkeun Kim*</u>, Suha Kwak* \\
-<span style="color:darkred">**IPIU**</span> 2026 
+<span style="color:darkred">Preprint</span> 
 
 - **Part-Aware Bottom-Up Group Reasoning for Fine-Grained Social Interaction Detection** \\
 <a href="https://arxiv.org/abs/2511.03666" style="color: #7289da; text-decoration: none;">[Paper]</a>
