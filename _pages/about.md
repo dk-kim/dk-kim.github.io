@@ -31,7 +31,7 @@ My primary research interest is in computer vision especially group activity und
   <br> Aug. 2025 - Feb. 2026
 - Lecturer for future scholars at [POSTECH](https://postech.ac.kr), <font size="3">Pohang, Korea</font>
   <br> Department of Computer Science and Engineering
-  <br> Aug. 2025 - Current
+  <br> Aug. 2025 - Feb. 2026
 - Researcher at [POSTECH](https://postech.ac.kr), <font size="3">Pohang, Korea</font>
   <br> Computer Vision Laboratory
   <br> Aug. 2018 - Feb. 2019
